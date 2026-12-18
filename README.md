@@ -17,3 +17,5 @@ This project analyzes six months of historical Apple Inc. (`AAPL`) stock data us
    pip install -r requirements.txt
 
    python src/baseline_analysis.py
+
+python src/trend_analysis.py
